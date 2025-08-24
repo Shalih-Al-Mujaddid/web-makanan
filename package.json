@@ -1,0 +1,30 @@
+{
+  "name": "web-makanan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghifari123610/web-makanan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ghifari123610/web-makanan/issues"
+  },
+  "homepage": "https://github.com/ghifari123610/web-makanan#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "vite": "^6.3.2"
+  },
+  "devDependencies": {}
+}
